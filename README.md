@@ -1,6 +1,11 @@
 <div align="center">
 
-# Bhuvan Nayak
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Bhuvan+Nayak+%F0%9F%91%8B;AI+Engineer+%7C+Backend+Dev;Building+Agentic+AI+Systems)](https://git.io/typing-svg)
+
+**B.Tech CSE (AI & Robotics) · VIT Chennai · CGPA 9.41**
+
+I build agentic AI systems, LLM-powered apps, and production-ready APIs.
+Fast learner. Systems thinker. Competitive programmer.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhuvan-nayak)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/bhuvan_3005/)
