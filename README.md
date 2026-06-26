@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Bhuvan+Nayak+%F0%9F%91%8B;AI+Engineer+%7C+Backend+Dev;Building+Agentic+AI+Systems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Bhuvan+Nayak+%F0%9F%91%8B;AI+Engineer+%7C+Backend+Dev)](https://git.io/typing-svg)
 
 **B.Tech CSE (AI & Robotics) · VIT Chennai · CGPA 9.41**
 
